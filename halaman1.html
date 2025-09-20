@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game</title>
+  <link rel="stylesheet" href="halaman1.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="container">
+    <h1>Word Scramble ManTra</h1>
+    <button id="playBtn">Play</button>
+  </div>
+
+  <button id="helpBtn" class="help-button">Help</button>
+  <button id="infoBtn" class="info-button">Information</button>
+<img src="BHAWARA.jpg" alt="Logo Bhawara" class="logo-bhawara">
+<button id="toggleMusic" class="music-button">Music</button>
+
+
+  <!-- Modal Help -->
+  <div id="helpModal" class="modal">
+    <div class="modal-content">
+      <span class="close" data-modal="helpModal">&times;</span>
+      <h2>Cara Bermain</h2>
+      <p>Tebak kata yang telah diacak. Klik "Play" untuk mulai!</p>
+    </div>
+  </div>
+
+  <!-- Modal Information -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close" data-modal="infoModal">&times;</span>
+      <h2>Information</h2>
+      <p>Scramble ManTra (Scramble Makanan Tradisional Nusantara)
+merupakan media pembelajaran interaktif yang dirancang untuk memperkenalkan dan meningkatkan wawasan kebudayaan peserta didik, khususnya Generasi Alpha, terhadap makanan khas Nusantara dengan cara yang menyenangkan dan edukatif.</p>
+
+<h2>Akila Rafifa Anjani (Penyusun)</h2>
+
+<p>Terima Kasih Kepada:</p>
+	<h4>•	Dwi Martati, S.Pd., M.Si. (Pembimbing)</h4>
+	<h4>•	Rita Isnaeni, S.Pd. (Ahli Materi)</h4>
+	<h4>•	Yohana Krisna Rosidha, S. T. (Ahli Media)</h4>
+	<h4>•	Teman-teman yang telah membantu menguji coba Scramble ManTra</h4>
+
+<p>Sumber:</p>
+	<p>•	Latar dan gambar dari canva dan google picture</p>
+	<p>•	Referensi isi dari berbagai literatur budaya Nusantara</p>
+    </div>
+  </div>
+
+  <audio id="bgm" src="musik.mp3" autoplay loop hidden></audio>
+
+  <script src="halaman1.js"></script>
+</body>
+</html>

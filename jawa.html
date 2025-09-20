@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Scramble - Makanan Sumatera</title>
+    <link rel="stylesheet" href="jawa.css" />
+</head>
+<body>
+<!-- Music Control Button -->
+<button id="music-toggle" class="music-button">
+    <img id="music-icon" src="speaker.svg" alt="Music Icon" width="30" />
+</button>
+
+
+<audio id="bg-music" loop>
+  <source src="musik.mp3" type="audio/mpeg" />
+</audio>
+
+
+<div class="container">
+    <h1>Word Scramble: Makanan JAWA</h1>
+    <div id="lives" class="lives">Nyawa: 3</div>
+    <div id="score" class="score">Score: 0</div>
+    <div id="image-container" class="image-container">
+        <img id="food-image" src="" alt="Makanan" class="food-image" />
+    </div>
+    <div id="scrambled-word" class="scrambled-word"></div>
+<div id="letter-buttons" class="letter-buttons"></div>
+
+<!-- Tombol Clear pindah ke sini -->
+<button id="clear-btn" class="hidden">Clear</button>
+
+<!-- Popup tetap di bawah -->
+<div class="overlay" id="popupOverlay">
+    <div class="popup" id="popupBox">
+        <button class="close-btn" onclick="hidePopup()">X</button>
+        <img src="" alt="Gambar Makanan" id="pop-image"/>
+        <div id="message" class="message"></div>
+        <div id="description" class="description"></div>
+        <button id="next-btn" class="hidden">Next Word</button>
+    </div>
+</div>
+
+    <button id="restart-btn" class="hidden">GAME OVER click here</button>
+</div>
+
+
+
+<script src="jawa.js"></script>
+
+</body>
+</html>
